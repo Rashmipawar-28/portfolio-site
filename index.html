@@ -3,80 +3,137 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rashmi R. — Shopify and WordPress developer</title>
+  <title>Rashmi R. | Shopify and WordPress developer</title>
   <meta name="description" content="Frontend developer with 10 years of experience building fast, custom Shopify themes and WordPress sites for small businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="logo" href="#top">Rashmi R.</a>
+      <a class="logo" href="#top">Rashmi R<span>.</span></a>
       <nav aria-label="Main">
         <a href="#work">Work</a>
         <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a class="btn btn--small" href="#contact">Contact</a>
+        <a href="#process">Process</a>
+        <a class="btn btn--small" href="#contact">Start a project</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero wrap">
-      <p class="eyebrow">Shopify and WordPress developer</p>
-      <h1>Fast, custom stores and sites that are easy to run.</h1>
-      <p class="lead">I build custom Shopify theme sections, speed up slow stores, and make WordPress sites for small businesses. Ten years of frontend experience, clean code, and no unnecessary apps.</p>
-      <div class="hero__actions">
-        <a class="btn" href="#work">See my work</a>
-        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="pill">Available for new projects</p>
+          <h1>Shopify stores that look good, load fast and sell more.</h1>
+          <p class="lead">I'm a frontend developer with 10 years of experience. I build custom Shopify sections, fix and speed up themes, and make WordPress sites for small businesses.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#work">See my work</a>
+            <a class="btn btn--ghost" href="#contact">Get a free quote</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>10 yrs</strong><span>frontend experience</span></li>
+            <li><strong>OS 2.0</strong><span>custom sections</span></li>
+            <li><strong>0 apps</strong><span>needed for my sections</span></li>
+          </ul>
+        </div>
+        <figure class="hero__visual">
+          <img src="images/kumbhvale-hero.jpg" width="1600" height="800" alt="Three Kumbhvale candles from the demo store">
+          <figcaption>Kumbhvale Candle Co., a demo store I built</figcaption>
+        </figure>
       </div>
     </section>
 
     <section id="work" class="section wrap">
-      <h2>Selected work</h2>
-      <div class="cards">
-        <article class="card">
-          <div class="card__tag">Shopify · Liquid · JavaScript</div>
-          <h3>Custom section pack for a candle brand</h3>
-          <p>Five editable Online Store 2.0 sections for Kumbhvale Candle Co., a demo brand: hero banner, product grid, FAQ with search structured data, testimonials and a sticky add-to-cart bar. No apps, no jQuery.</p>
-          <ul class="card__links">
-            <li><a href="https://github.com/Rashmipawar-28/shopify-section-pack">Code on GitHub</a></li>
-          </ul>
-        </article>
+      <p class="eyebrow">Selected work</p>
+      <h2>Recent projects</h2>
 
-        <article class="card">
-          <div class="card__tag">Shopify · Performance</div>
-          <h3>Speed and conversion case study</h3>
-          <p>A before-and-after audit of a slow demo store: responsive images, deferred scripts, no layout jumps, and a sticky add-to-cart on mobile. Measured with Lighthouse. Results coming soon.</p>
-          <ul class="card__links">
-            <li><a href="https://github.com/Rashmipawar-28/shopify-speed-case-study">Read the case study</a></li>
+      <article class="project">
+        <div class="project__media">
+          <img src="images/kumbhvale-hero.jpg" width="1600" height="800" alt="Kumbhvale Candle Co. home page banner" loading="lazy">
+          <div class="project__thumbs">
+            <img src="images/masala-chai.jpg" width="480" height="600" alt="Masala Chai candle" loading="lazy">
+            <img src="images/monsoon-petrichor.jpg" width="480" height="600" alt="Monsoon Petrichor candle" loading="lazy">
+            <img src="images/rose-and-saffron.jpg" width="480" height="600" alt="Rose and Saffron candle" loading="lazy">
+            <img src="images/konkan-coast.jpg" width="480" height="600" alt="Konkan Coast candle" loading="lazy">
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="tag">Shopify · Liquid · JavaScript</p>
+          <h3>Kumbhvale Candle Co.: custom theme sections</h3>
+          <p>A complete demo store for a candle brand, built on Shopify's Dawn theme with five custom Online Store 2.0 sections. The owner can edit every word, image and layout in the theme editor.</p>
+          <ul class="checks">
+            <li>Hero banner that loads first for a fast first paint</li>
+            <li>Product grid with sale badges and responsive images</li>
+            <li>FAQ with search-friendly structured data</li>
+            <li>Sticky add-to-cart bar on mobile product pages</li>
+            <li>Theme managed through GitHub, like a real client project</li>
           </ul>
-        </article>
+          <a class="btn btn--ghost" href="https://github.com/Rashmipawar-28/shopify-section-pack">View the code</a>
+        </div>
+      </article>
 
-        <article class="card card--soon">
-          <div class="card__tag">WordPress</div>
+      <article class="project project--reverse">
+        <div class="project__media project__media--panel">
+          <div class="metric">
+            <p class="metric__label">What the audit fixes</p>
+            <ul class="metric__list">
+              <li><code>srcset</code> images sized for phones</li>
+              <li>Hero loads first, the rest lazily</li>
+              <li>Render-blocking script removed</li>
+              <li><code>aspect-ratio</code> stops layout jumps</li>
+              <li>Fonts swap in without a blank flash</li>
+            </ul>
+            <p class="metric__note">Before and after Lighthouse results coming soon.</p>
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="tag">Shopify · Performance</p>
+          <h3>Making a slow Shopify store fast</h3>
+          <p>A before-and-after audit of a slow store: oversized images, a render-blocking slider and layout jumps on mobile. Each fix is written up with the Liquid code, so a store owner can see exactly what changed.</p>
+          <ul class="checks">
+            <li>Responsive images sized for each screen</li>
+            <li>Scripts deferred, slider rebuilt in pure CSS</li>
+            <li>No layout jumps while images load</li>
+          </ul>
+          <a class="btn btn--ghost" href="https://github.com/Rashmipawar-28/shopify-speed-case-study">Read the case study</a>
+        </div>
+      </article>
+
+      <article class="project project--soon">
+        <div class="project__body">
+          <p class="tag">WordPress</p>
           <h3>Small-business website</h3>
           <p>A custom WordPress theme for a local business, with an enquiry form and local SEO. Coming soon.</p>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
     <section id="services" class="section section--tint">
       <div class="wrap">
-        <h2>What I can help with</h2>
+        <p class="eyebrow">Services</p>
+        <h2>How I can help your store</h2>
         <div class="services">
           <div class="service">
+            <span class="service__icon" aria-hidden="true">◆</span>
             <h3>Custom Shopify sections</h3>
-            <p>New homepage or product page sections that you can edit yourself in the theme editor.</p>
+            <p>New homepage and product page sections that you can edit yourself, with no extra apps or monthly fees.</p>
           </div>
           <div class="service">
+            <span class="service__icon" aria-hidden="true">⚡</span>
             <h3>Store speed fixes</h3>
-            <p>Faster mobile pages through image, script and theme clean-up, with before-and-after scores.</p>
+            <p>Faster mobile pages through image, script and theme clean-up, with before and after scores.</p>
           </div>
           <div class="service">
+            <span class="service__icon" aria-hidden="true">✎</span>
             <h3>Theme fixes and tweaks</h3>
             <p>Layout bugs, design changes and small features on your existing Shopify theme.</p>
           </div>
           <div class="service">
+            <span class="service__icon" aria-hidden="true">▣</span>
             <h3>WordPress sites</h3>
             <p>Simple, fast business websites with forms, basic SEO and easy content editing.</p>
           </div>
@@ -84,23 +141,41 @@
       </div>
     </section>
 
-    <section id="about" class="section wrap about">
-      <h2>About me</h2>
-      <p>I'm a frontend developer with 10 years of experience, mostly building large web applications with Angular. Earlier in my career I built WordPress and Shopify sites, including custom Shopify themes. I care about clear code, fast pages and sites that store owners can update without calling a developer.</p>
+    <section id="process" class="section wrap">
+      <p class="eyebrow">Process</p>
+      <h2>Simple from start to finish</h2>
+      <ol class="steps">
+        <li><strong>Tell me what you need</strong><span>Send your store link and what you'd like to change.</span></li>
+        <li><strong>Get a plan and a fixed quote</strong><span>You'll know the price and the timeline before any work starts.</span></li>
+        <li><strong>I build on a copy of your theme</strong><span>Your live store stays untouched until you approve the changes.</span></li>
+        <li><strong>Review and go live</strong><span>You check everything, then I publish and walk you through it.</span></li>
+      </ol>
     </section>
 
-    <section id="contact" class="section section--tint">
-      <div class="wrap contact">
+    <section id="about" class="section section--tint">
+      <div class="wrap about">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>Hi, I'm Rashmi</h2>
+        </div>
+        <p>I'm a frontend developer with 10 years of experience, mostly building large web applications with Angular. Earlier in my career I built WordPress and Shopify sites, including custom Shopify themes. I care about clear code, fast pages and sites that store owners can update without calling a developer.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap">
+      <div class="contact">
         <h2>Let's talk about your store</h2>
-        <p>Tell me what you'd like to change, and I'll reply with a plan and a quote.</p>
-        <a class="btn" href="mailto:hello.storedev@gmail.com">Email me</a>
+        <p>Tell me what you'd like to change, and I'll reply with a plan and a fixed quote.</p>
+        <a class="btn btn--light" href="mailto:hello.storedev@gmail.com">Email me</a>
         <p class="small">hello.storedev@gmail.com</p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <p>© 2027 Rashmi R. Demo brands on this page are fictional.</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2027 Rashmi R. Brands shown on this page are fictional demo brands.</p>
+    </div>
   </footer>
 </body>
 </html>
